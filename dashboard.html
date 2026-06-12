@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Dominique Designs</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/auth.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Dominique Designs</a>
+        <nav class="nav-menu" id="nav-menu">
+          <a href="index.html">Home</a>
+          <a href="#profile">Profile</a>
+          <a href="#projects">Projects</a>
+          <a href="#settings">Settings</a>
+        </nav>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="dashboard-page">
+      <section class="dashboard-hero">
+        <div class="container dashboard-hero-inner">
+          <div>
+            <span class="eyebrow">Client Dashboard</span>
+            <h1>Welcome, <span id="user-name">Designer</span></h1>
+            <p>
+              Access your profile, saved projects, favorite designs, and account
+              settings from one secure location.
+            </p>
+          </div>
+          <button class="btn btn-secondary" id="sign-out-btn">Sign Out</button>
+        </div>
+      </section>
+
+      <section class="section" id="profile">
+        <div class="container section-grid">
+          <div class="profile-card auth-card">
+            <h2>Profile Information</h2>
+            <p class="profile-line"><span>Name</span><strong id="profile-name">Loading...</strong></p>
+            <p class="profile-line"><span>Email</span><strong id="profile-email">Loading...</strong></p>
+            <p class="profile-line"><span>Member Since</span><strong id="profile-created">Loading...</strong></p>
+          </div>
+          <div class="account-card auth-card" id="settings">
+            <h2>Account Settings</h2>
+            <p>Manage your account access, profile information, and authentication status.</p>
+            <p class="small-text">
+              For security, use Firebase Authentication for login, password reset, and session management.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-label">Saved Projects</span>
+            <h2>Project Library</h2>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-image floor-plan"></div>
+              <div class="project-info">
+                <h3>Saved Floor Plan</h3>
+                <p>Archived Archicad floor plan with project notes and client revisions.</p>
+                <span>Status: Active</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-image elevation"></div>
+              <div class="project-info">
+                <h3>Elevation Study</h3>
+                <p>Elevations and façade presentations for residential design.</p>
+                <span>Status: Pending</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-label">Favorites</span>
+            <h2>Favorite Designs</h2>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-item gallery-4"></div>
+            <div class="gallery-item gallery-5"></div>
+            <div class="gallery-item gallery-6"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/scripts.js"></script>
+    <script type="module" src="assets/js/dashboard.js"></script>
+  </body>
+</html>
